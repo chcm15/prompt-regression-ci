@@ -1,0 +1,13 @@
+{
+  "prompt": "prompts/triagem.txt",
+  "cases": "cases/triagem.json",
+  "baseline": "baseline.json",
+  "minScore": 0.9,
+  "maxDrop": 0.02,
+  "criticalTag": "critico",
+  "defaultChecks": [
+    { "type": "json", "keys": ["categoria", "prioridade", "resumo"] },
+    { "type": "maxWords", "field": "resumo", "value": 15 },
+    { "type": "notMatches", "field": "resumo", "pattern": "[\\w.]+@[\\w.]+|\\d{4,}" }
+  ]
+}
